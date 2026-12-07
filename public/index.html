@@ -12,6 +12,7 @@
         <nav id="tabs" class="tabs"></nav>
         <div id="news">
         </div>
+        <footer class="footer">Headlines from BBC News, ČT24 and Techmeme. This site is not affiliated with them.</footer>
         <script src="js/main.js"></script>
         <template id="tab--template">
             <button class="tab" type="button" aria-pressed="false"></button>
@@ -24,7 +25,7 @@
         <template id="news__row--template">
             <div class="article">
                 <h4 class="article__heading"><a class="article__link"></a></h4>
-                <span class="article__date"></span>
+                <p class="article__meta"><span class="article__source"></span> · <span class="article__date"></span></p>
                 <p class="article__desc"></p>
             </div>
         </template>

@@ -33,6 +33,7 @@ document.addEventListener("DOMContentLoaded", async () => {
                 const link = el.querySelector(".article__link");
                 link.href = article.link;
                 link.innerText = article.title;
+                el.querySelector(".article__source").innerText = article.source;
                 el.querySelector(".article__date").innerText = new Date(
                     article.publishedAt,
                 ).toLocaleString(undefined, {

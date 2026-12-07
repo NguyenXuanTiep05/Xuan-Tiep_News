@@ -163,12 +163,15 @@ body {
     color: var(--muted);
 }
 
-.article__date {
+.article__meta {
     grid-area: date;
     align-self: end;
     font-size: 0.95rem;
-    font-variant-numeric: tabular-nums;
     color: var(--muted);
+}
+
+.article__date {
+    font-variant-numeric: tabular-nums;
 }
 
 .article__desc {
@@ -186,6 +189,19 @@ body {
 }
 
 .article__desc:empty {
+    display: none;
+}
+
+.footer {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem 2rem;
+    font-size: 0.9rem;
+    color: var(--muted);
+    border-top: 1px solid var(--rule);
+}
+
+#loading ~ .footer {
     display: none;
 }
 
