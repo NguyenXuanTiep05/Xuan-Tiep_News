@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title></title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+    <body>
+        <div id="loading">Loading...</div>
+        <div id="news">
+        </div>
+        <script src="js/main.js"></script>
+        <template id="news__section--template">
+            <article class="news__section">
+                <h2 class="news__heading"></h2>
+                <div class="news__list"></div>
+            </article>
+        </template>
+        <template id="news__row--template">
+            <div class="article">
+                <h4 class="article__heading"></h4> <a class="article__link">[link]</a> <span class="article__date"></span>
+                <p class="article__desc"></p>
+            </div>
+        </template>
+    </body>
+</html>
