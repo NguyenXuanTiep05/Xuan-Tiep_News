@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+    <style>
+        .paper {
+            fill: #141821;
+        }
+
+        .ink {
+            fill: #e8ecf3;
+        }
+
+        .accent {
+            fill: #5b9dff;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .paper {
+                fill: #e8ecf3;
+            }
+
+            .ink {
+                fill: #141821;
+            }
+
+            .accent {
+                fill: #2f6fe0;
+            }
+        }
+    </style>
+    <rect class="paper" x="2" y="4" width="28" height="24" rx="5"/>
+    <rect class="ink" x="6" y="8" width="20" height="4" rx="1"/>
+    <rect class="accent" x="6" y="15" width="8" height="9" rx="1"/>
+    <rect class="ink" x="17" y="15" width="9" height="2" rx="1"/>
+    <rect class="ink" x="17" y="18.5" width="9" height="2" rx="1"/>
+    <rect class="ink" x="17" y="22" width="6" height="2" rx="1"/>
+</svg>

@@ -3,11 +3,11 @@
 class News {
     public function getFeed(string $feed): array {
         $feeds = [
-            "cz-politics" => "https://ct24.ceskatelevize.cz/rss/domaci",
-            "cz-economics" => "https://ct24.ceskatelevize.cz/rss/ekonomika",
             "world-politics" => "https://feeds.bbci.co.uk/news/world/rss.xml",
             "world-economics" => "https://feeds.bbci.co.uk/news/business/rss.xml?edition=int",
-            "world-tech" => "https://hnrss.org/frontpage?points=100",
+            "cz-politics" => "https://ct24.ceskatelevize.cz/rss/domaci",
+            "cz-economics" => "https://ct24.ceskatelevize.cz/rss/ekonomika",
+            "world-tech" => "https://www.techmeme.com/feed.xml",
         ];
 
         $urls = $feeds;
@@ -29,9 +29,14 @@ class News {
 
             $rss = simplexml_load_string($xml);
             foreach ($rss->channel->item as $item) {
+                $description = html_entity_decode((string)$item->description, ENT_QUOTES | ENT_HTML5, "UTF-8");
+                if ($name === "world-tech") {
+                    $description = "";
+                }
+
                 $results[$name][] = [
                     "title" => (string)$item->title,
-                    "description" => (string)$item->description,
+                    "description" => $description,
                     "link" => (string)$item->link,
                     "publishedAt" => date(DATE_ATOM, strtotime((string)$item->pubDate)),
                 ];
